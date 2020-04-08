@@ -1,4 +1,4 @@
-# How to Manually Update the Website
+# How to Manually Update the SDK Docs
 
 If you need to update the API docs, here's how you can do it.
 
