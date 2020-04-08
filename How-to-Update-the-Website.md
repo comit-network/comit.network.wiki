@@ -1,6 +1,6 @@
 # How to Manually Update the SDK Docs
 
-If you need to update the API docs, here's how you can do it.
+If you need to update the SDK docs, here's how you can do it.
 
 ```
 .
