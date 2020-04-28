@@ -5,6 +5,7 @@
 - When you want to publish your changes for real to `https://comit.network/docs/`, run `yarn docusaurus docs:version <your version e.g. 0.15.3>`.
 - The above command will create a `version-0.15.3` folder in `versioned_docs` and `version-0.15.3-sidebars.json` in `versioned_sidebars`. Think of these files as versioned snapshots of the documentation.
 - That's it. You can commit and push.
+- The website is automatically redeployed whenever `master` is updated.
 
 # Workflow for an Existing Version
 
