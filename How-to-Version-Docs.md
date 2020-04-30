@@ -1,4 +1,4 @@
-# Prerequisites.
+# Prerequisites
 
 Read [Docusaurus Versioning](https://v2.docusaurus.io/docs/versioning/).
 
