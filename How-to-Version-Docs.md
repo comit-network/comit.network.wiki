@@ -44,8 +44,9 @@ You want to update the documentation for an existing version in `versioned_docs/
 |   └── comit.network/
            └── docs/
                  └── comit-sdk/ # Generated Docs
-           └── versioned_docs/       
-                 └── comit-sdk/ # Generated Docs
+           └── versioned_docs/  
+                 └── version-0.15.2/    # Generated Folder
+                         └── comit-sdk/ # Generated Docs
 ```
 
 - In `comit.network/`, regenerate SDK docs by running `yarn build:sdk`. 
