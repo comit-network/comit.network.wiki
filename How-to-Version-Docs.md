@@ -40,6 +40,14 @@ Before you proceed, make sure you have `comit-js-sdk` and `comit.network` repos 
 
 You want to update the documentation for an existing version in `versioned_docs/version-0.15.2`.
 
+Check that the `comit-sdk` folder in `docs` is generated for the version you want to re-generate (`0.15.2` in this example) before you re-generate it. You can do so by checking the [commit-hash used in file-links](https://github.com/comit-network/comit.network/blob/8b7d014dac7c44d3c5be8befa83e0e0cca340859/docs/comit-sdk/classes/_cnd_axios_rfc7807_middleware_.problem.md#L37) in files the comit-sdk folder. For `0.15.2` the commit is `ee6360f` as one can see from the [release page](https://github.com/comit-network/comit-js-sdk/releases). 
+
+If the `comit-sdk` version points to the correct version (i.e. the hash is correct) you can just generate the version again:
+- Remove the version string (e.g. e.g. `0.15.2`) you want to overwrite in [`versions.json`](https://github.com/comit-network/comit.network/blob/master/versions.json). 
+- Then, run `yarn docusaurus docs:version 0.15.2`.
+
+If the `comit-sdk` in `docs` does not point to the SDK version you want to update, then you should reset the `comit-sdk` in docs to that version before re-generating the version (i.e. `0.15.2`). Follow the steps below to do so.
+
 - First, make sure you have the `comit-js-sdk` checked out to the existing version and not `master`.
 
 ```
