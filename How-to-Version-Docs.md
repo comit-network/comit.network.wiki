@@ -12,8 +12,9 @@ Before you proceed, make sure you have `comit-js-sdk` and `comit.network` repos 
 ```
 
 - Only modify files in `docs/`. You can create new `.md` files or modify existing files.
-  - Avoid modifying `versioned_docs/` directly. Instead use the `yarn docusaurus docs:version` command explained in [Publishing as a New Version](#publishing-as-a-new-version)
-- Generate SDK docs by running `yarn build:sdk`. 
+  - Avoid modifying `versioned_docs/` directly. 
+  - Instead, use the `yarn docusaurus docs:version` command explained in [Publishing as a New Version](#publishing-as-a-new-version)
+- In `comit.network/`, regenerate SDK docs by running `yarn build:sdk`. 
   - This command uses the `comit-js-sdk` repo version on your machine e.g. `master` or `0.15.2`. 
   - This command will automatically generate SDK docs of `comit-js-sdk` and update the website files. 
 - Commit and push your changes. Merge it.
@@ -40,7 +41,7 @@ You want to update the documentation for an existing version in `versioned_docs/
 |   └── comit.network/
 ```
 
-- From `comit.network/`, regenerate SDK docs by running `yarn build:sdk`. 
+- In `comit.network/`, regenerate SDK docs by running `yarn build:sdk`. 
   - This step ensures that the current `comit-sdk/` in `docs/` does not overwrite the folder in the existing version. Instead, we use the same `comit-sdk/` version.
 - Remove the version string (e.g. e.g. `0.15.2`) you want to overwrite in [`versions.json`](https://github.com/comit-network/comit.network/blob/master/versions.json). 
 - Then, run `yarn docusaurus docs:version 0.15.2`.
