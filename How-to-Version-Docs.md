@@ -1,3 +1,8 @@
+# Prerequisites.
+
+Read [Docusaurus Versioning](https://v2.docusaurus.io/docs/versioning/).
+
+
 # Workflow
 
 Before you proceed, make sure you have `comit-js-sdk` and `comit.network` repos in the same directory on your machine:
