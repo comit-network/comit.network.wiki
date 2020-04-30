@@ -8,7 +8,9 @@ Before you proceed, make sure you have `comit-js-sdk` and `comit.network` repos 
 |   ├── comit-js-sdk/ ~ tag 0.15.2
 |   └── comit.network/
            └── docs/
+                 └── comit-sdk/ # Generated Docs
            └── versioned_docs/       
+                 └── comit-sdk/ # Generated Docs
 ```
 
 - Only modify files in `docs/`. You can create new `.md` files or modify existing files.
@@ -37,8 +39,12 @@ You want to update the documentation for an existing version in `versioned_docs/
 ```
 .
 ├──work/
-|   ├── comit-js-sdk/ ~ 0.15.2 (the version you want to update)
+|   ├── comit-js-sdk/ ~ tag 0.15.2
 |   └── comit.network/
+           └── docs/
+                 └── comit-sdk/ # Generated Docs
+           └── versioned_docs/       
+                 └── comit-sdk/ # Generated Docs
 ```
 
 - In `comit.network/`, regenerate SDK docs by running `yarn build:sdk`. 
