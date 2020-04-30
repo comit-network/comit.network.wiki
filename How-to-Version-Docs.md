@@ -9,8 +9,9 @@ Before you proceed, make sure you have `comit-js-sdk` and `comit.network` repos 
 |   └── comit.network/
            └── docs/
                  └── comit-sdk/ # Generated Docs
-           └── versioned_docs/       
-                 └── comit-sdk/ # Generated Docs
+           └── versioned_docs/  
+                 └── version-0.15.2/    # Generated Folder
+                         └── comit-sdk/ # Generated Docs
 ```
 
 - Only modify files in `docs/`. You can create new `.md` files or modify existing files.
