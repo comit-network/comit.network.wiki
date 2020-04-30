@@ -32,9 +32,8 @@ Before you proceed, make sure you have `comit-js-sdk` and `comit.network` repos 
 
 - To publish your changes, run `yarn docusaurus docs:version <your NEW version e.g. 0.15.3>`.
   - The above command will create a new `version-0.15.3` folder in `versioned_docs/` and `version-0.15.3-sidebars.json` in `versioned_sidebars`. Think of these files as versioned snapshots of the documentation.
-  - The new version will be viewable on `https://comit.network/docs/` as the default version.
 - Commit and push your changes. Merge.
-  - Your changes will be published under `https://comit.network/docs/`
+  - The new version will be viewable on `https://comit.network/docs/` as the default version.
   - The website is automatically redeployed whenever `master` is updated.
 
 # Publishing as an Existing Version
