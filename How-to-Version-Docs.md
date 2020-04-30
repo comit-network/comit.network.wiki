@@ -46,7 +46,7 @@ If the `comit-sdk` version points to the correct version (i.e. the hash is corre
 - Remove the version string (e.g. e.g. `0.15.2`) you want to overwrite in [`versions.json`](https://github.com/comit-network/comit.network/blob/master/versions.json). 
 - Then, run `yarn docusaurus docs:version 0.15.2`.
 
-If the `comit-sdk` in `docs` does not point to the SDK version you want to update, then you should reset the `comit-sdk` in docs to that version before re-generating the version (i.e. `0.15.2`). Follow the steps below to do so.
+If the `comit-sdk` in `docs` does not point to the SDK version you want to update, then you should reset the `comit-sdk` in `docs` to that version before re-generating the version (i.e. `0.15.2`). Follow the steps below to do so.
 
 - First, make sure you have the `comit-js-sdk` checked out to the existing version and not `master`.
 
